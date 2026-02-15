@@ -46,19 +46,19 @@ st.markdown(
     /* Global */
     .stApp {
         font-family: 'Inter', sans-serif;
-        background-color: #ffffff;
-        color: #0f2027;
+        background-color: #f8f9fa;
+        color: #2a0845;
     }
 
     /* Sidebar */
     section[data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+        background: linear-gradient(180deg, #2a0845 0%, #6441a5 100%);
         color: #ffffff;
     }
     section[data-testid="stSidebar"] .stMarkdown h1,
     section[data-testid="stSidebar"] .stMarkdown h2,
     section[data-testid="stSidebar"] .stMarkdown h3 {
-        color: #e0e0e0 !important;
+        color: #f0e6ff !important;
     }
     /* Sidebar widget labels */
     section[data-testid="stSidebar"] label {
@@ -75,7 +75,7 @@ st.markdown(
     
     /* Input widgets in interaction area (not sidebar) */
     .stSelectbox label, .stFileUploader label {
-         color: #0f2027 !important;
+         color: #2a0845 !important;
     }
 
     /* Metric cards */
@@ -83,17 +83,17 @@ st.markdown(
         background: #ffffff;
         border-radius: 12px;
         padding: 16px 20px;
-        border: 1px solid #e0e0e0;
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        border: 1px solid #d1c4e9;
+        box-shadow: 0 4px 6px rgba(42, 8, 69, 0.1);
     }
     div[data-testid="stMetric"] label {
-        color: #555555 !important;
+        color: #6441a5 !important;
         font-weight: 600;
         font-size: 0.9rem;
         font-family: 'Inter', sans-serif;
     }
     div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
-        color: #0f2027 !important;
+        color: #2a0845 !important;
         font-weight: 700;
         font-size: 1.8rem;
         font-family: 'Inter', sans-serif;
@@ -103,7 +103,7 @@ st.markdown(
     .main-title {
         font-size: 2.5rem;
         font-weight: 700;
-        background: linear-gradient(90deg, #0f2027 0%, #2c5364 100%);
+        background: linear-gradient(90deg, #2a0845 0%, #6441a5 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         text-align: center;
@@ -112,7 +112,7 @@ st.markdown(
     }
     .sub-title {
         text-align: center;
-        color: #555;
+        color: #6441a5;
         font-size: 1.1rem;
         margin-bottom: 2rem;
         font-family: 'Inter', sans-serif;
@@ -127,11 +127,11 @@ st.markdown(
         border-radius: 8px 8px 0 0;
         padding: 10px 20px;
         font-weight: 600;
-        color: #444;
+        color: #6441a5;
         font-family: 'Inter', sans-serif;
     }
     .stTabs [aria-selected="true"] {
-        background-color: #0f2027 !important;
+        background-color: #2a0845 !important;
         color: white !important;
         border-bottom: none;
     }

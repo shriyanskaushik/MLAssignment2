@@ -124,19 +124,19 @@ models = {
         max_iter=1000, random_state=42, solver="lbfgs", multi_class="multinomial", penalty="l2"
     ),
     "Decision Tree": DecisionTreeClassifier(
-        random_state=42, max_depth=15, min_samples_leaf=5
+        random_state=42, max_depth=20, min_samples_leaf=5
     ),
     "KNN": KNeighborsClassifier(
-        n_neighbors=7, weights="distance"
+        n_neighbors=5, weights="distance"
     ),
     "Naive Bayes": GaussianNB(),
     "Random Forest": RandomForestClassifier(
-        n_estimators=300, random_state=42, max_depth=20, n_jobs=-1
+        n_estimators=500, random_state=42, max_depth=20, n_jobs=-1
     ),
     "XGBoost": XGBClassifier(
-        n_estimators=300,
+        n_estimators=500,
         max_depth=6,
-        learning_rate=0.1,
+        learning_rate=0.05,
         random_state=42,
         eval_metric="mlogloss",
         objective="multi:softprob",
