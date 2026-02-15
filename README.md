@@ -4,7 +4,7 @@
 
 The goal of this project is to build and compare **6 machine learning classification models** to estimate the **obesity level** of individuals based on their eating habits and physical condition.
 
-This is a **multiclass classification** problem with **7 target classes** ranging from "Insufficient Weight" to "Obesity Type III". The project includes model training, evaluation using multiple metrics, and an interactive **Streamlit web application** for real-time predictions.
+This is a **multiclass classification** problem with **7 target classes** ranging from "Insufficient Weight" to "Obesity Type III". The project includes model training, evaluation using multiple metrics, and an interactive **Streamlit web application** featuring a custom **Midnight Purple** theme for real-time predictions.
 
 ---
 
@@ -69,10 +69,10 @@ Six classification models were trained and evaluated:
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Logistic Regression** | 0.8818 | 0.9834 | 0.8803 | 0.8818 | 0.8808 | 0.8620 |
 | **Decision Tree** | 0.9102 | 0.9704 | 0.9157 | 0.9102 | 0.9108 | 0.8958 |
-| **KNN** | 0.8487 | 0.9731 | 0.8461 | 0.8487 | 0.8390 | 0.8256 |
+| **KNN** | 0.8652 | 0.9664 | 0.8623 | 0.8652 | 0.8602 | 0.8436 |
 | **Naive Bayes** | 0.5154 | 0.8390 | 0.5472 | 0.5154 | 0.4717 | 0.4556 |
-| **Random Forest** | 0.9409 | 0.9949 | 0.9464 | 0.9409 | 0.9422 | 0.9315 |
-| **XGBoost** | 0.9551 | 0.9978 | 0.9567 | 0.9551 | 0.9554 | 0.9477 |
+| **Random Forest** | 0.9385 | 0.9949 | 0.9437 | 0.9385 | 0.9399 | 0.9287 |
+| **XGBoost** | 0.9551 | 0.9977 | 0.9561 | 0.9551 | 0.9554 | 0.9476 |
 
 ### Observations
 
@@ -80,9 +80,9 @@ Six classification models were trained and evaluated:
 |:---|:---|
 | **Logistic Regression** | Serves as a strong baseline with ~88% accuracy. It effectively separates distinct classes but struggles with complex non-linear boundaries compared to tree-based methods. |
 | **Decision Tree** | Captures non-linear relationships well (~91% accuracy) but has slightly lower AUC than ensemble methods, likely due to some overfitting on the training data. |
-| **KNN** | Moderate performance (~85%). It is computationally expensive during inference and sensitive to the "curse of dimensionality" with 16 features. |
+| **KNN** | Moderate performance (~86.5%). It is computationally expensive during inference and sensitive to the "curse of dimensionality" with 16 features. |
 | **Naive Bayes** | Worst performer (~51%). The assumption of feature independence is clearly violated in this dataset (e.g., Weight vs BMI characteristics), leading to poor predictions. |
-| **Random Forest** | Excellent performance (~94%). The ensemble of trees reduces variance and improves generalization, making it robust against noise. |
+| **Random Forest** | Excellent performance (~93.9%). The ensemble of trees reduces variance and improves generalization, making it robust against noise. |
 | **XGBoost** | **Best Performer (~95.5%)**. Gradient boosting sequentially corrects errors, achieving the highest Accuracy and AUC. It is the most reliable model for this classification task. |
 
 ---
